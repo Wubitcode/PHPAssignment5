@@ -1,0 +1,36 @@
+AI Reflection
+
+    1 How Did You Use AI in This Assignment?
+
+I Used AI to help debug, and sometimes comment PHP code for better understanding of the incident management system.
+
+Mostly used AI as a reference and modified the code to fit my project structure.
+
+Examples:
+
+Prompt: “Fix the edit incident form so clicking update doesn’t cause 404 in my PHP project folder PHPAssignment5” → applied absolute paths to fix edit and delete links.
+
+
+Researched PHP documentation for concepts more detail (like absolute vs relative paths, header() redirects).
+
+       2 How Did You Understand, Verify, and Adapt the Code?
+
+Verified by testing locally: checking incident list, edit form, and delete actions.
+
+
+Learned new ways to manage  project links,added a BASE_URL constant to simplify URLs for future use.
+
+Traced controller logic to ensure correct views were included for each action.
+
+      3 What Did You Learn or Get Better At Through This Work?
+
+Improved understanding of PHP includes, form actions, and browser URL paths.
+
+Learned the difference between absolute and relative paths in web projects.
+
+Got better at debugging 404 errors and verifying controller workflows.
+
+what Went well: fixed edit/update/delete workflows, made code cleaner with comments and understood the MVC stracture (Conterollers Model and Views).
+
+Challenges: initially struggled with pathes and linkes becouse i used to use relative pathes and some  updates didn't work.AI(Lucy) remined me to use Absolte paths, all links work correctly
+I alsofocused on security while in coding, so Lucy (AI) helped me  check best practices.
